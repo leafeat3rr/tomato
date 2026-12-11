@@ -1,0 +1,15 @@
+body {
+     font-family: "Roboto Flex", sans-serif;
+    padding: 23px;
+    text-align: center;
+    background: rgb(250, 206, 244);
+    color: rgb(10, 91, 10);
+}
+img {
+    width: 401px;
+}
+img:hover {
+    transform: rotate(30deg) scaleX(1) ScaleY(2);
+
+    box-shadow: 23px 23px 23px rgb(158, 37, 37);
+}
